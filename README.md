@@ -27,3 +27,25 @@
 
 # Factory Pattern:
     Is used to create objects without using exposing the object creation logic to the client.
+    Ex: Parent interface -> C1 , C2, C3 
+    Factory class --> 
+        new C1();
+        new C2();
+        new C3();
+    Clinet 1 --requests --> FactoryClass () --> C1()
+    Clinet 2 --requests --> FactoryClass()  --> C3()
+
+# Abstract factory pattern:
+    Which provides an interface for creating families of objects without specifying their concrete classes.
+# Factory Patterns
+    Simple Factory
+    Factory Method Pattern
+    Abstract Factory Pattern
+
+# Factory Method Pattern
+    It defines an interface for creating objects, and allows subclasses to decide which concrete object to create.
+    Factory of p
+
+# Builder Pattern:
+    That helps us create complex objects easily, by keeping the object creation process flexible , readble, and maintable.
+    

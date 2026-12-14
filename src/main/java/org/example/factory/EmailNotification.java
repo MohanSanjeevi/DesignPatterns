@@ -1,0 +1,8 @@
+package org.example.factory;
+
+public class EmailNotification implements Notification{
+    @Override
+    public void send() {
+        System.out.println(" send email notification");
+    }
+}
